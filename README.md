@@ -51,7 +51,7 @@ The original dataset also contains `Avg. Area Number of Bedrooms` and `Address`.
 ## Run Locally
 
 ```bash
-git clone 
+git clone git@github.com:Khushank16/USA-Housing-Price-Prediction-using-a-Decision-Tree-Regressor.git
 cd USA-Housing-Price-Prediction-using-a-Decision-Tree-Regressor
 
 python -m venv venv
